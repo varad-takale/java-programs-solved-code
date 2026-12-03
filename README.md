@@ -5,7 +5,7 @@
 
 A simple Java program that demonstrates how to print a **decreasing star (`*`) pattern** using `System.out.println()`
 
-This project is designed for beginners who are learning the fundamentals of **Java programming, classes, methods, and console output**.
+This project is designed for beginners who are learning the fundamentals of **Java programming, classes, methods, and console output**
 
 
 
